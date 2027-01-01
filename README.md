@@ -140,6 +140,45 @@ Intelligent-IT-Support-System/
 
 ---
 
+# 🧪 Run Locally
+
+Start each service in its own terminal from the indicated folder.
+
+## 1. ML Service
+
+```powershell
+cd D:\PERSONAL\IT-Support\ML-Service
+"D:\anaconda\python.exe" -m uvicorn main:app --reload --port 8000
+```
+
+The ML API runs at `http://localhost:8000`.
+
+## 2. Backend
+
+```powershell
+cd D:\PERSONAL\IT-Support\backend
+.\mvnw.cmd spring-boot:run
+```
+
+Set the database, JWT, and Google OAuth environment variables before starting the backend. It runs at `http://localhost:8080`.
+
+## 3. Frontend
+
+```powershell
+cd D:\PERSONAL\IT-Support\frontend
+npm install
+npm run dev
+```
+
+The Vite development server runs at `http://localhost:5173`.
+
+## How the Backend Communicates with the ML Service
+
+When an employee submits a ticket, the React frontend sends the ticket request to the Spring Boot REST API. The backend sends the ticket title and description to the ML service with an HTTP `POST` request to `/predict`. When both services run locally, the backend uses `http://127.0.0.1:8000`; in Docker Compose, it uses `http://ml-service:8000`.
+
+The ML service preprocesses the text, predicts the ticket category, urgency, and impact, then derives the priority and whether manual review is needed. It returns the prediction as JSON to the backend, which handles the result as part of the ticket workflow.
+
+---
 # ⚙️ Run with Docker Compose
 
 ## 1. Configure environment variables
@@ -195,6 +234,7 @@ GitHub: [KoppulaDurgaPrasad](https://github.com/KoppulaDurgaPrasad)
 # ⭐ Support
 
 If you find this project useful, consider giving the repository a star.
+
 
 
 
