@@ -1,0 +1,26 @@
+{
+    "categories": {
+        "1": "Account and Authentication",
+        "3": "End User Support",
+        "4": "Enterprise Application Support",
+        "5": "Hardware and Equipment Support",
+        "6": "Network and Infrastructure",
+        "7": "Physical Access Management",
+        "8": "System Monitoring and Alerts",
+        "9": "IT Procurement",
+        "11": "Security and Access Incidents",
+        "12": "Capacity and Service Reporting"
+    },
+    "departments": {
+        "1": "Identity Management",
+        "3": "IT Helpdesk",
+        "4": "Application Support",
+        "5": "Hardware Support",
+        "6": "IT Infrastructure",
+        "7": "Physical Security",
+        "8": "IT Operations",
+        "9": "Procurement",
+        "11": "Security Operations",
+        "12": "Service Management"
+    }
+}

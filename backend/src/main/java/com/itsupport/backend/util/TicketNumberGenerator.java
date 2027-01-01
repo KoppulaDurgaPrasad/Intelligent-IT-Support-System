@@ -1,0 +1,33 @@
+
+package com.itsupport.backend.util;
+
+import org.springframework.stereotype.Component;
+
+import java.time.LocalDate;
+import java.time.ZoneOffset;
+import java.time.format.DateTimeFormatter;
+import java.util.Locale;
+import java.util.UUID;
+
+@Component
+public class TicketNumberGenerator {
+
+    private static final String PREFIX = "TKT";
+
+    private static final DateTimeFormatter DATE_FORMAT =
+            DateTimeFormatter.ofPattern("yyyyMMdd");
+
+    public String generate() {
+
+        String date = LocalDate.now(ZoneOffset.UTC)
+                .format(DATE_FORMAT);
+
+        String uniqueCode = UUID.randomUUID()
+                .toString()
+                .replace("-", "")
+                .substring(0, 12)
+                .toUpperCase(Locale.ROOT);
+
+        return PREFIX + "-" + date + "-" + uniqueCode;
+    }
+}
