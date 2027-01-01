@@ -57,6 +57,7 @@ The project is organized as three services: `frontend`, `backend`, and `ML-Servi
 - Git and GitHub
 - Maven
 - npm
+- Postman for REST API testing
 - IntelliJ IDEA and Visual Studio Code
 
 ---
@@ -88,6 +89,7 @@ Google OAuth is used as an external identity provider. Credentials and database 
 - Priority calculation and manual-review indication
 - Employee and department information management
 - React single page application with protected routes
+- REST API testing with Postman
 
 ---
 
@@ -193,6 +195,11 @@ GitHub: [KoppulaDurgaPrasad](https://github.com/KoppulaDurgaPrasad)
 # ⭐ Support
 
 If you find this project useful, consider giving the repository a star.
+
+
+
+
+
 
 
 
